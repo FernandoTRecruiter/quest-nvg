@@ -3,7 +3,7 @@
 Usar o **Meta Quest 3** como óculos de visão noturna em jogos de airsoft, com um APK próprio que tira
 o máximo das câmeras do headset (e, se precisar, de uma câmera USB externa).
 
-Projeto pessoal e privado. Começou em 2026-12-22.
+Projeto pessoal. Começou em 2026-12-22.
 
 ## Status
 
